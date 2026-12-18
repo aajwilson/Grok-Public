@@ -1,0 +1,26 @@
+[
+  {
+    "positionId": "pos.1001",
+    "positionName": "Living Room",
+    "parentPositionId": "home.0001",
+    "description": ""
+  },
+  {
+    "positionId": "pos.1002",
+    "positionName": "Kitchen",
+    "parentPositionId": "home.0001",
+    "description": ""
+  },
+  {
+    "positionId": "pos.1003",
+    "positionName": "Hallway",
+    "parentPositionId": "home.0001",
+    "description": ""
+  },
+  {
+    "positionId": "pos.1004",
+    "positionName": "Master Bedroom",
+    "parentPositionId": "home.0001",
+    "description": ""
+  }
+]
