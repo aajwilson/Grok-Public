@@ -1,0 +1,17 @@
+# Bytecode
+__pycache__/
+*.pyc
+
+# Local secrets and tokens
+.env*
+ha-token*
+
+# OS junk
+.DS_Store
+
+# Real Aqara exports and sync output. Example fixtures live at
+# aqara-ha-name-sync/examples/*.json and stay tracked.
+aqara_devices.json
+aqara_rooms.json
+report.json
+plan.json

@@ -1,0 +1,56 @@
+[
+  {
+    "did": "lumi.0011223344556677",
+    "deviceName": "Living Room Motion Sensor",
+    "model": "lumi.sensor_motion.aq2",
+    "modelType": 1,
+    "parentDid": "lumi.0000000000000aaa",
+    "positionId": "pos.1001",
+    "state": 1,
+    "firmwareVersion": "0.0.0_0000"
+  },
+  {
+    "did": "lumi1.aabbccddeeff0011",
+    "deviceName": "Kitchen Door Sensor",
+    "model": "lumi.sensor_magnet.aq2",
+    "modelType": 1,
+    "parentDid": "lumi.0000000000000aaa",
+    "positionId": "pos.1002",
+    "state": 1,
+    "firmwareVersion": "0.0.0_0000"
+  },
+  {
+    "did": "lumi3.1122334455667788",
+    "deviceName": "Hallway Light Switch",
+    "model": "lumi.switch.b2nacn02",
+    "modelType": 1,
+    "parentDid": "lumi.0000000000000aaa",
+    "positionId": "pos.1003",
+    "state": 1,
+    "firmwareVersion": "0.0.0_0000"
+  },
+  {
+    "did": "matt.ffeeddccbbaa0099",
+    "deviceName": "Bedroom Plug",
+    "model": "lumi.plug.maeu01",
+    "modelType": 1,
+    "positionId": "pos.1004",
+    "state": 1
+  },
+  {
+    "did": "lumi.0000000000000aaa",
+    "deviceName": "Hub",
+    "model": "lumi.gateway.acn01",
+    "modelType": 0,
+    "positionId": "pos.1001",
+    "state": 1
+  },
+  {
+    "did": "virtual.9988776655443322",
+    "serial": "9988776655443322",
+    "deviceName": "Virtual Thermostat",
+    "model": "virtual.thermostat",
+    "positionId": "pos.1001",
+    "state": 1
+  }
+]
